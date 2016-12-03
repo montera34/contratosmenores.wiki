@@ -59,3 +59,7 @@ que es donde podrás comparar en qué se diferencian las dos versioens del repos
 
 ¡Gracias por colaborar!
 
+
+#Si tienes permiso de escritura en el repositorio
+
+Por completar.
