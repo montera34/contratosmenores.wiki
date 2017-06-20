@@ -1,6 +1,6 @@
 #Si no tienes permiso de escritura en el repositorio
 
-## Haz un _fork_ del respositorio en tu _tuusuario_ 
+## Haz un _fork_ del respositorio en _tu-usuario_ 
 
 1. Sitúate en https://github.com/numeroteca/contratosmenores/
 2. Haz click en "fork" en el menú de arriba a la derecha.
