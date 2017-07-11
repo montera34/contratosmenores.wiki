@@ -16,6 +16,6 @@ The following format is expected.
 dates | numbers | details | name | name | name | name
 ... | ... | ... | ... | ... | ... | ... 
 
-You may use any kind of spreadsheet program to achieve the above structure. Remember to save as .tsv
+You may use any kind of spreadsheet program to achieve the above structure. It is very important to have a first row with proper descriptions for each column. Avoid special characters and spaces in the first row. If a description row is not given the visualization will not be launched. Finally, remember to save your data as .tsv
 
 ### Visualize your data
